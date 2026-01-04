@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jogo Educativo: Segurança Digital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Jogo Educativo: Segurança Digital</h1>
+    <section id="start-screen" class="card">
+      <p>Teste seus conhecimentos sobre segurança na internet! Responda perguntas e veja sua pontuação.</p>
+      <label for="playerName">Seu nome (opcional):</label>
+      <input id="playerName" placeholder="Seu nome" />
+      <button id="startBtn">Começar</button>
+    </section>
+
+    <section id="game-screen" class="card hidden">
+      <div class="top-bar">
+        <div id="playerInfo">Jogador: —</div>
+        <div id="score">Pontos: 0</div>
+      </div>
+      <div id="questionBox" class="question">Pergunta aparecerá aqui</div>
+      <div id="answers" class="answers"></div>
+      <div class="controls">
+        <button id="nextBtn" class="hidden">Próxima</button>
+        <button id="quitBtn">Sair</button>
+      </div>
+    </section>
+
+    <section id="end-screen" class="card hidden">
+      <h2>Fim de Jogo</h2>
+      <p id="finalMessage"></p>
+      <p id="finalScore"></p>
+      <button id="playAgainBtn">Jogar novamente</button>
+      <button id="downloadReportBtn">Baixar relatório (HTML)</button>
+    </section>
+
+    <footer class="footer card">
+      <small>Projeto: Jogo Educativo Web sobre Segurança Digital — Atividade Extensionista</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
